@@ -1,19 +1,19 @@
 {
-  "version": "4.31.0",
+  "version": "4.32.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mgantlett/nomos/releases/download/v4.31.0/nomos_Windows_x86_64.zip",
+      "url": "https://github.com/mgantlett/nomos/releases/download/v4.32.0/nomos_Windows_x86_64.zip",
       "bin": [
         "nomos.exe"
       ],
-      "hash": "0920a0891f9fccbcd9d2612b88a2258e3d478dfd143d5782c15473a47fe9c65f"
+      "hash": "6d2cf8c25ef3c78639b54e4509e0ae9bc25f463ea0f63b6e7f51dcab4cad21be"
     },
     "arm64": {
-      "url": "https://github.com/mgantlett/nomos/releases/download/v4.31.0/nomos_Windows_arm64.zip",
+      "url": "https://github.com/mgantlett/nomos/releases/download/v4.32.0/nomos_Windows_arm64.zip",
       "bin": [
         "nomos.exe"
       ],
-      "hash": "d7592a12649ed4ba4208bf13a509a36ec99d62889a53ee5f44ebdfe9b189753e"
+      "hash": "1c9afc309cc6e992af8ff84a71d6d6e5e8eaf458566dc89bfab9bb1c90b6b88c"
     }
   },
   "homepage": "https://github.com/mgantlett/nomos",
