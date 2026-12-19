@@ -1,22 +1,22 @@
 {
-  "version": "4.50.1",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/mgantlett/nomos/releases/download/v4.50.1/nomos_Windows_x86_64.zip",
-      "bin": [
-        "nomos.exe"
-      ],
-      "hash": "dcd746d7f2b02edcdeaca1575571e5dab656166946c0413fe13b7660c3d78fda"
+    "version": "4.50.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/mgantlett/nomos/releases/download/v4.50.2/nomos_Windows_x86_64.zip",
+            "bin": [
+                "nomos.exe"
+            ],
+            "hash": "9d4787eb81664a3ec0a750d503219778d94fd6911f26be5c59b1d53019810d0d"
+        },
+        "arm64": {
+            "url": "https://github.com/mgantlett/nomos/releases/download/v4.50.2/nomos_Windows_arm64.zip",
+            "bin": [
+                "nomos.exe"
+            ],
+            "hash": "f457b77d65a806f0546d741a80403aa94e108a17612921a05863b2df3153984c"
+        }
     },
-    "arm64": {
-      "url": "https://github.com/mgantlett/nomos/releases/download/v4.50.1/nomos_Windows_arm64.zip",
-      "bin": [
-        "nomos.exe"
-      ],
-      "hash": "ac3e0174bb2f60d8e037297ba8553c6bbc8aefdd88d8d9cf74a2927571a3b112"
-    }
-  },
-  "homepage": "https://github.com/mgantlett/nomos",
-  "license": "Apache-2.0",
-  "description": "Deterministic engineering substrate and 58-gate AST verification layer between coding agents and Git"
+    "homepage": "https://github.com/mgantlett/nomos",
+    "license": "Apache-2.0",
+    "description": "Deterministic engineering substrate and 42-gate deterministic verification layer between coding agents and Git"
 }
